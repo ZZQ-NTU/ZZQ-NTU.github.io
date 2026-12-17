@@ -30,7 +30,7 @@ My research interests lie broadly in **Spatiotemporal Data Mining, Representatio
 
 
 
-  <p><strong>[2026-12-16]</strong>  🎖️ Invited to serve as Area Chair for ACM MM 2027 !
+  <p><strong>[2026-12-16]</strong>  🎖️ I was invited to serve as Area Chair for ACM MM 2027 !</p>
     
   <p><strong>[2026-11-13]</strong>  🎉 One first-authored paper "<a href="https://arxiv.org/abs/2611.20180" target="_blank" rel="noopener noreferrer">UrbanROI: Causal Modeling for Regional ROI Forecasting under POI Entry</a>" was accepted to KDD 2027 Research Track ! See you in San Jose !</p>
 
