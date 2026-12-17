@@ -82,6 +82,11 @@ My research interests lie broadly in **Spatiotemporal Data Mining, Representatio
 
 <h2 id="services">Services</h2>
 
+
+### Area Chair
+- **[2027]** ACM MM
+
+
 ### Conference Reviewer
  
 - **[2027]** AAAI, KDD, WSDM, ARR (NAACL/COLING), ICLR, WWW, IJCAI
